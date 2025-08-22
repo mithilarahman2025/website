@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Professional SEO Meta Tags -->
+    <title>TempMail Pro - Secure Temporary Email Service | Stay Anonymous & Safe</title>
+    <meta name="description" content="TempMail Pro - Professional temporary email service for secure, anonymous communication. Generate disposable emails instantly, protect your privacy, and maintain security online.">
+    <meta name="keywords" content="temporary email, disposable email, secure email, anonymous email, temp mail, email privacy, secure communication, disposable inbox">
+    <meta name="author" content="TempMail Pro">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Professional Open Graph Meta Tags -->
+    <meta property="og:title" content="TempMail Pro - Secure Temporary Email Service">
+    <meta property="og:description" content="Professional temporary email service for secure, anonymous communication. Generate disposable emails instantly and protect your privacy.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tempmailpro.com">
+    <meta property="og:image" content="https://tempmailpro.com/og-image.png">
+    <meta property="og:site_name" content="TempMail Pro">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Professional Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TempMail Pro - Secure Temporary Email Service">
+    <meta name="twitter:description" content="Professional temporary email service for secure, anonymous communication. Generate disposable emails instantly and protect your privacy.">
+    <meta name="twitter:image" content="https://tempmailpro.com/twitter-image.png">
+    <meta name="twitter:site" content="@TempMailPro">
+    <meta name="twitter:creator" content="@TempMailPro">
+    
+    <!-- Professional Favicon and Icons -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📧</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📧</text></svg>">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📧</text></svg>">
+    
+    <!-- Professional Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    
+    <!-- Professional Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Professional Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TempMail Pro",
+        "description": "Professional temporary email service for secure, anonymous communication",
+        "url": "https://tempmailpro.com",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "TempMail Pro"
+        }
+    }
+    </script>
+</head>
+<body class="dark-theme">
+    <!-- Professional Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <p>Initializing TempMail Pro...</p>
+    </div>
+
+    <!-- Professional App Container -->
+    <div class="app-container">
+        <!-- Professional Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo" role="banner">
+                    <div class="logo-icon" aria-hidden="true">📧</div>
+                    <h1>TempMail Pro</h1>
+                </div>
+                <button class="theme-btn" id="themeToggle" aria-label="Toggle theme" title="Switch between light and dark themes">
+                    <span class="sun-icon" aria-hidden="true">☀️</span>
+                    <span class="moon-icon" aria-hidden="true">🌙</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Professional Main Content -->
+        <main class="main-content" role="main">
+            <!-- Professional Email Card Section -->
+            <section class="email-card-section" aria-labelledby="email-card-title">
+                <div class="email-card">
+                    <div class="card-header">
+                        <h2 id="email-card-title">Your Professional Temporary Email</h2>
+                        <p>Generate secure, disposable email addresses instantly. Perfect for testing, registration, and maintaining your privacy online.</p>
+                    </div>
+                    
+                    <!-- Professional Email Expiry Timer -->
+                    <div class="email-expiry" role="timer" aria-live="polite">
+                        <span class="expiry-icon" aria-hidden="true">⏰</span>
+                        <span class="expiry-text">Expires in</span>
+                        <span id="expiryTimer" class="expiry-timer">10:00</span>
+                        <button class="extend-btn" id="extendBtn" aria-label="Extend email expiry by 5 minutes">
+                            <span class="extend-icon" aria-hidden="true">⏳</span>
+                            Extend
+                        </button>
+                    </div>
+                    
+                    <!-- Professional Email Display -->
+                    <div class="email-display">
+                        <div class="email-address">
+                            <div class="email-text" id="emailText" role="textbox" aria-label="Generated temporary email address">Generating...</div>
+                            <button class="copy-btn" id="copyBtn" aria-label="Copy email address to clipboard">
+                                <span class="copy-icon" aria-hidden="true">📋</span>
+                                <span class="copy-text">Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </section>
+
+            <!-- Professional Action Buttons -->
+            <section class="action-buttons" aria-labelledby="action-buttons-title">
+                <div class="button-grid">
+                    <button class="action-btn new-email-btn" id="newEmailBtn" aria-label="Generate new temporary email address">
+                        <div class="btn-loader" aria-hidden="true"></div>
+                        <span class="btn-icon" aria-hidden="true">✨</span>
+                        <span class="btn-text">New Email</span>
+                    </button>
+                    
+                    <button class="action-btn refresh-btn" id="refreshBtn" aria-label="Refresh inbox to check for new emails">
+                        <div class="btn-loader" aria-hidden="true"></div>
+                        <span class="btn-icon" aria-hidden="true">🔄</span>
+                        <span class="btn-text">Refresh</span>
+                    </button>
+                    
+                    <button class="action-btn delete-btn" id="deleteBtn" aria-label="Delete current email address and generate new one">
+                        <div class="btn-loader" aria-hidden="true"></div>
+                        <span class="btn-icon" aria-hidden="true">🗑️</span>
+                        <span class="btn-text">Delete Email</span>
+                    </button>
+                    
+                                         <button class="action-btn auto-refresh-btn" id="autoRefreshBtn" aria-label="Toggle automatic email refresh" onclick="console.log('Button clicked directly!')">
+                         <div class="btn-loader" aria-hidden="true"></div>
+                         <span class="btn-icon" aria-hidden="true">⏰</span>
+                         <span class="btn-text">Start Auto-refresh</span>
+                     </button>
+                </div>
+            </section>
+
+            <!-- Professional Inbox Section -->
+            <section class="inbox-section" aria-labelledby="inbox-title">
+                <div class="inbox-header">
+                    <h3 id="inbox-title">Professional Inbox</h3>
+                    <div class="inbox-controls">
+                        <span class="email-count" id="emailCount" aria-live="polite">0 emails</span>
+                        <button class="clear-btn" id="clearBtn" aria-label="Clear all emails from inbox">Clear</button>
+                    </div>
+                </div>
+                
+                <div class="inbox-container" id="inboxContainer" role="region" aria-label="Email inbox">
+                    <!-- Inbox content will be populated by JavaScript -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Professional Footer -->
+        <footer class="app-footer" role="contentinfo">
+            <p>&copy; 2024 TempMail Pro. Professional temporary email service for secure communication.</p>
+        </footer>
+    </div>
+
+    <!-- Professional Email Preview Modal -->
+    <div class="modal-overlay" id="emailModal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Email Details</h3>
+                <button class="modal-close" id="modalClose" aria-label="Close email preview">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="email-details">
+                    <div class="email-meta">
+                        <span class="email-sender-label">From:</span>
+                        <span class="email-sender-value" id="modalSender"></span>
+                    </div>
+                    <div class="email-meta">
+                        <span class="email-time-label">Time:</span>
+                        <span class="email-time-value" id="modalTime"></span>
+                    </div>
+                </div>
+                <div class="email-content">
+                    <h4 id="modalSubject" class="email-subject"></h4>
+                    <div id="modalBody" class="email-body"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Professional Delete Confirmation Modal -->
+    <div class="modal-overlay" id="deleteModal" role="dialog" aria-labelledby="delete-modal-title" aria-hidden="true">
+        <div class="modal-content delete-confirmation">
+            <div class="modal-header">
+                <h3 id="delete-modal-title">Confirm Email Deletion</h3>
+                <button class="modal-close" id="deleteModalClose" aria-label="Close delete confirmation">×</button>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to delete the current email address?</p>
+                <div class="current-email" id="deleteEmailText"></div>
+                <div class="modal-actions">
+                    <button class="btn-secondary" id="cancelDelete">Cancel</button>
+                    <button class="btn-danger" id="confirmDelete">Delete Email</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Professional Toast Notification -->
+    <div class="toast" id="toast" role="alert" aria-live="polite" aria-hidden="true">
+        <span class="toast-message"></span>
+    </div>
+
+    <!-- Professional JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
